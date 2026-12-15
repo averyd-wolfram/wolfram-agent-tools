@@ -80,7 +80,7 @@ jobs:
           persist-credentials: false
       # No cache, as in build: nothing here installs, and what this job names
       # is what gets published.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           package-manager-cache: false
@@ -121,7 +121,7 @@ jobs:
       # explicitly, since setup-node turns caching on by itself once
       # package.json names a packageManager. One uncached install per build,
       # pre-releases included.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           package-manager-cache: false
